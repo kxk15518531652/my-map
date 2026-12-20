@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>华理 · 校园艺术地图</title><!-- 网页外观由 style.css 控制 -->
+<link rel="stylesheet" href="style.css">
+<body>
+<!-- 顶部标题和音乐按钮 -->
+<header><div><h1>漫步华理 <span class="subtitle">校园艺术地图</span></h1><small>华东理工大学 · 徐汇校区 / CAMPUS WALK</small></div><button id="music">♫ 开启音乐</button></header>
+<!-- 地图显示区域 -->
+<main><aside id="directory"><div class="panel"><div class="top"><strong>可点击地点　28</strong><button id="exit" aria-label="关闭侧栏">✕</button></div><input id="search" type="search" placeholder="搜索地点名称" aria-label="搜索地点名称"><div id="choices"></div><p id="empty" hidden>没有匹配的地点</p></div></aside><section><nav><button id="list">地点 · 28</button><button id="names" aria-pressed="false">建筑名称<span>OFF</span></button><small>悬停看名称　·　绿色标签可点击查看详情</small><button id="minus" aria-label="缩小">−</button><button id="fit">100%</button><button id="plus" aria-label="放大">＋</button></nav><div id="stage"><svg id="map" viewBox="0 0 2048 1448" aria-label="校园交互地图"><image id="scene" href="assets/maps/full.webp" width="2048" height="1448"/><image id="named" href="assets/maps/reference.webp" width="2048" height="1448" pointer-events="none"/><defs id="defs"><image id="base" href="assets/maps/base.webp" width="2048" height="1448"/></defs><g id="spots"></g></svg></div><p class="hint">点一点地图周围的三个小人，发现彩蛋。侧栏可查找有详情的地点。</p></section></main><footer>华理校园艺术地图 · V2.5</footer><dialog id="detail"><div class="content"><div class="tag" id="category">校园漫步 / CAMPUS STORIES</div><div class="top"><h2 id="title"></h2><button id="close" aria-label="关闭">✕</button></div><div class="photo" id="photo"></div><div id="credit"></div><div id="extra"></div><p class="desc" id="desc"></p><div class="source" id="source"></div><button class="back" id="back">返回校园地图 ↗</button></div></dialog>
+<script src="js/config.js"></script>
+<script src="js/geometry.js"></script>
+<script src="js/map.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/stories.js"></script></body></html>
